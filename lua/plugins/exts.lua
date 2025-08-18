@@ -1,4 +1,4 @@
--- ~/.config/nvim/lua/plugins.lua
+-- ~/.config/nvim/lua/exts.lua
 return {
   { "morhetz/gruvbox" },
   { "rust-lang/rust.vim" },
